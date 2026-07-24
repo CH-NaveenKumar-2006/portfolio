@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charugundla Naveen Kumar </title>
+<meta name="description" content="Charugundla Naveen Kumar — B.Tech CSE student, aspiring Spring Boot Java Developer, AI & ML enthusiast.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#081b29;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(0,0,0,.3);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00d4ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:30px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#081b29,#0d47a1,#6a11cb);
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero span{
+color:#00d4ff;
+}
+
+.hero h2{
+margin:20px 0;
+font-size:28px;
+font-weight:400;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+line-height:1.8;
+font-size:18px;
+color:rgba(255,255,255,.85);
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 35px;
+background:#00d4ff;
+color:black;
+border-radius:40px;
+text-decoration:none;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+section{
+padding:100px 10%;
+}
+
+section h2{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#00d4ff;
+}
+
+.section-sub{
+text-align:center;
+max-width:600px;
+margin:-25px auto 40px;
+color:rgba(255,255,255,.7);
+font-size:15px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+padding:35px;
+border-radius:20px;
+line-height:1.8;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.box,.project{
+background:rgba(255,255,255,.08);
+padding:35px;
+text-align:center;
+border-radius:20px;
+transition:.4s;
+backdrop-filter:blur(15px);
+}
+
+.box:hover,.project:hover{
+transform:translateY(-10px);
+background:#00d4ff;
+color:black;
+}
+
+.box i{
+font-size:45px;
+margin-bottom:15px;
+}
+
+.project{ text-align:left; }
+.project h3{ margin-bottom:12px; text-align:center; }
+.project .tag{
+display:inline-block;
+font-size:12px;
+padding:4px 12px;
+border-radius:20px;
+background:rgba(0,212,255,.15);
+color:#00d4ff;
+margin-bottom:14px;
+font-weight:600;
+}
+.project:hover .tag{
+background:rgba(0,0,0,.15);
+color:#081b29;
+}
+.project .stack{
+margin-top:14px;
+font-size:13px;
+opacity:.75;
+}
+
+.edu-card h3{ color:#00d4ff; margin-bottom:8px; }
+.edu-card p{ margin:4px 0; }
+.status-pill{
+display:inline-block;
+margin-top:14px;
+padding:6px 16px;
+border-radius:20px;
+background:rgba(0,212,255,.15);
+color:#00d4ff;
+font-size:13px;
+font-weight:600;
+}
+
+.cert-grid{ display:grid; gap:16px; }
+.cert-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.06);
+padding:16px 26px;
+border-radius:14px;
+flex-wrap:wrap;
+gap:6px;
+}
+.cert-row .name{ font-weight:500; }
+.cert-row .src{ color:#00d4ff; font-size:14px; }
+
+.contact-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-bottom:10px;
+}
+.contact-item{
+background:rgba(255,255,255,.06);
+padding:22px;
+border-radius:16px;
+text-align:center;
+text-decoration:none;
+color:white;
+transition:.3s;
+display:block;
+}
+.contact-item:hover{
+background:#00d4ff;
+color:black;
+transform:translateY(-5px);
+}
+.contact-item i{ font-size:26px; margin-bottom:10px; display:block; }
+
+.social{
+margin-top:30px;
+text-align:center;
+}
+.social a{
+color:white;
+font-size:28px;
+margin:15px;
+transition:.4s;
+display:inline-block;
+}
+.social a:hover{
+color:#00d4ff;
+transform:translateY(-4px);
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#06131f;
+color:rgba(255,255,255,.6);
+font-size:14px;
+}
+
+@media(max-width:768px){
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+nav a{
+margin:10px;
+display:inline-block;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero h2{
+font-size:20px;
+}
+
+.section-sub{ margin-top:-10px; }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">CH Naveen Kumar</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certifications</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section id="home" class="hero">
+<div class="hero-text">
+<h1>Hello, I'm <span>Charugundla Naveen Kumar</span></h1>
+<h2>Aspiring Spring Boot Java Developer</h2>
+
+<p>
+B.Tech CSE student passionate about building scalable backend applications
+using Java and Spring Boot, and exploring Artificial Intelligence &
+Machine Learning.
+</p>
+
+<a href="#about" class="btn">Explore</a>
+</div>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+
+<div class="card">
+<p>
+Hello! I'm Charugundla Naveen Kumar, a final-year B.Tech Computer Science
+and Engineering student at JNTUH University College of Engineering,
+Manthani. I'm an aspiring software developer with a strong interest in
+Java backend development using Spring Boot.
+</p>
+<br>
+<p>
+I enjoy learning new technologies and building projects that solve
+real-world problems — from chatbots to learning tools. Alongside backend
+development, I've also built good working knowledge of Artificial
+Intelligence and Machine Learning through hands-on courses and workshops,
+and I'm currently looking for an internship where I can apply both.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="grid">
+
+<div class="box">
+<i class="fa-brands fa-java"></i>
+<h3>Java</h3>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-leaf"></i>
+<h3>Spring Boot</h3>
+</div>
+
+<div class="box">
+<i class="fa-brands fa-python"></i>
+<h3>Python</h3>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-brain"></i>
+<h3>AI & ML</h3>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-code"></i>
+<h3>HTML CSS JS</h3>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-database"></i>
+<h3>MySQL & MongoDB</h3>
+</div>
+
+<div class="box">
+<i class="fa-brands fa-git-alt"></i>
+<h3>Git & GitHub</h3>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-diagram-project"></i>
+<h3>Data Structures & OOP</h3>
+</div>
+
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+
+<div class="card edu-card">
+<h3>Bachelor of Technology</h3>
+<p>Computer Science &amp; Engineering</p>
+<p>JNTUH University College of Engineering, Manthani</p>
+<p>2023 – Present</p>
+<span class="status-pill">Currently 4th Year, 1st Semester</span>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="grid">
+
+<div class="project">
+<span class="tag">Shipped</span>
+<h3>Fashion Chat Bot</h3>
+<p>An online shopping chatbot with product listings and a conversational interface, built to help users browse and get product recommendations.</p>
+<p class="stack">HTML · CSS · Python · JavaScript</p>
+</div>
+
+<div class="project">
+<span class="tag">In Development</span>
+<h3>Student Study Buddy</h3>
+<p>An interactive learning application focused on improving student comprehension and exam preparation through clear, structured concept explanations.</p>
+<p class="stack">In progress</p>
+</div>
+
+</div>
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<p class="section-sub">Courses and workshops I've completed to strengthen my AI/ML and automation fundamentals.</p>
+
+<div class="card">
+<div class="cert-grid">
+<div class="cert-row"><span class="name">Workshop on Generative AI &amp; Machine Learning</span><span class="src">Fundamentals &amp; real-world applications</span></div>
+<div class="cert-row"><span class="name">Intro to Machine Learning</span><span class="src">Kaggle</span></div>
+<div class="cert-row"><span class="name">Python Programming</span><span class="src">Kaggle</span></div>
+<div class="cert-row"><span class="name">Generative AI Fundamentals</span><span class="src">Databricks</span></div>
+<div class="cert-row"><span class="name">Introduction to generative AI and agents</span><span class="src">Microsoft</span></div>
+<div class="cert-row"><span class="name">Automation</span><span class="src">UiPath</span></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<div class="contact-grid">
+<a class="contact-item" href="mailto:vasusai6281@gmail.com">
+<i class="fa-solid fa-envelope"></i>
+vasusai6281@gmail.com
+</a>
+<a class="contact-item" href="tel:+917989439707">
+<i class="fa-solid fa-phone"></i>
++91 79894 39707
+</a>
+<div class="contact-item" style="cursor:default;">
+<i class="fa-solid fa-location-dot"></i>
+Suryapet, Telangana, India
+</div>
+</div>
+
+<div class="social">
+<a href="https://www.linkedin.com/in/naveen-kumar-charugundla-bb27623b1" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+</div>
+
+</section>
+
+<footer>
+© 2026 Charugundla Naveen Kumar
+</footer>
+
+</body>
+</html>
